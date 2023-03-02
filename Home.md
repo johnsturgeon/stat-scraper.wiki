@@ -27,6 +27,7 @@ This plugin will capture game data for 2v2 (more to come later) and send the dat
 Data is sent to the web server in `json` format
 
 <details><summary>Example JSON payload</summary>
+
 ```json
 {
   "match_id": "CD6037F211EDB657B35CC186FAD22F24",
