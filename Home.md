@@ -6,7 +6,7 @@ Run your own 'tracker' for Rocket League!  Track all your stats and display them
 
 This project contains two separate components:
 
-1. A plugin for [BakkesMod](https://github.com/bakkesmodorg) using the BakkesModSDK
+1. A plugin for [BakkesMod](https://github.com/bakkesmodorg) using the BakkesModSDK [Installation Instructions](#)
 2. A Web Server - [A docker container](https://hub.docker.com/repository/docker/johnofcamas/stat-scraper-web/general) 
  that runs a web server for viewing stats and mongo database for storing stats.
 
