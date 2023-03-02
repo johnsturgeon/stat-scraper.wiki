@@ -9,6 +9,6 @@ Here's a quick guide to getting up and going quickly with the plugin
 1. Test the installation by going to http://localhost:8822/ in a browser (you should see the home page)
 1. Play a game of 'Ranked Duos' to verify that the scoreboard is updating in real time
 
-## NOTES
+**NOTES**
 * Right now, the only playlist that is supported is Ranked Duos, I'm working on more game modes
 * Submit an issue to make a request for a feature here (TODO: Link to issues)
