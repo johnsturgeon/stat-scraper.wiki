@@ -1,6 +1,6 @@
-# Docker Web Server and Stats Database Description
+## Docker Web Server and Stats Database Description
 
-The Stat Web Server has two functions:
+### The Stat Web Server has two functions:
 
 * Provide a REST api for the Plugin to send data
 * Provide a Web Frontend for viewing in-game information and stats
