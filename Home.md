@@ -1,5 +1,7 @@
 # Rocket League BakkesMod Stat Scraper Plugin
 
+In a hurry?  Check out the [[Quick Start]]!
+
 ## Overview
 
 Run your own 'tracker' for Rocket League!  Track all your stats and display them on your own website.
