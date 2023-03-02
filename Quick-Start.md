@@ -1,4 +1,4 @@
-Here's a quick guide to getting up and going quickly with the plugin
+### Step by step guide for getting up and going quickly with the plugin
 1. Install [BakkesMod](https://www.bakkesmod.com/) (if you haven't already)
 1. Install the Stats Scraper Plugin from the BakkesMod plugin site (TODO: Link here)
 1. Install [Docker Desktop](https://www.docker.com)
@@ -9,6 +9,6 @@ Here's a quick guide to getting up and going quickly with the plugin
 1. Test the installation by going to http://localhost:8822/ in a browser (you should see the home page)
 1. Play a game of 'Ranked Duos' to verify that the scoreboard is updating in real time
 
-**NOTES**
+### Additional notes
 * Right now, the only playlist that is supported is Ranked Duos, I'm working on more game modes
 * Submit an issue to make a request for a feature here (TODO: Link to issues)
