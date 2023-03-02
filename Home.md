@@ -1,5 +1,3 @@
-Welcome to the stat-scraper wiki!
-
 # Rocket League BakkesMod Stat Scraper Plugin
 
 ## Overview
