@@ -17,12 +17,18 @@ This project contains two separate components:
 * Once installed it will run in the background and send live game data to the [Web Server](#)
 This plugin will capture game data for 2v2 (more to come later) and send the data to your own database for long term tracking
 
-Data sent:
+### Events that trigger data send:
+
+* Roster Change (player joins game or leaves)
+* Score Change (any player's score changes)
+
+### Payload (data sent)
+
+Data is sent to the web server in `json` format
+
+<details><summary>Example JSON payload</summary>
 ```json
 {
-  "_id": {
-    "$oid": "63fc3467ed67bbcfd282657d"
-  },
   "match_id": "CD6037F211EDB657B35CC186FAD22F24",
   "playlist_id": 11,
   "start_timestamp": 1677472383,
@@ -112,7 +118,7 @@ Data sent:
   "game_state": 2
 }
 ```
-
+</details>
 ## Docker Web Server and Stats Database Description
 
 The Stat Web Server has two functions:
